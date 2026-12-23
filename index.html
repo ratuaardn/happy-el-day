@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff1e9">
+<title>Happy Birthday, El! ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+*{box-sizing:border-box}body{margin:0;background:#fff8f2;color:#573b42;font-family:'DM Sans',sans-serif}
+main{width:min(760px,92%);margin:auto}.hero{min-height:95vh;display:grid;place-items:center;text-align:center;padding:45px 12px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"✦";position:absolute;color:#e8ad91;font-size:3rem;opacity:.55}.hero:before{top:14%;left:9%}.hero:after{right:10%;bottom:17%}
+.kicker{text-transform:uppercase;letter-spacing:.22em;color:#b77a70;font-size:.72rem;font-weight:700}
+h1,h2{font-family:'Playfair Display',serif;font-weight:500;color:#8d5360}h1{font-size:clamp(3.1rem,10vw,6rem);line-height:1.02;margin:20px 0}h1 em{color:#d18a82}
+p{line-height:1.85;color:#8a6d70}.lead{max-width:500px;margin:0 auto 25px}
+button{border:0;border-radius:999px;padding:14px 23px;background:#9c5c68;color:#fff;font:600 .9rem 'DM Sans';cursor:pointer;box-shadow:0 9px 24px #9c5c6828}
+section{padding:62px 0;border-top:1px solid #f0dfd5}h2{font-size:clamp(2rem,6vw,3rem);margin:12px 0}.card{background:#fffdfb;border:1px solid #f0dfd5;border-radius:24px;padding:clamp(22px,5vw,36px);box-shadow:0 15px 40px #8d53600d}
+.center{text-align:center}.cake{font-size:3rem;animation:bob 2.2s infinite ease-in-out}@keyframes bob{50%{transform:translateY(-8px)}}
+.hidden-note{display:none;margin-top:22px;padding:20px;border-radius:18px;background:#fff1e9;color:#80535a;line-height:1.8}
+.letter{white-space:pre-line;line-height:2;color:#74585d}.small{font-size:.8rem;color:#a78988}footer{text-align:center;padding:45px 8px 65px;color:#ad8e8b}
+</style>
+</head>
+<body>
+<main>
+<header class="hero">
+ <div>
+  <div class="cake">🎂</div>
+  <div class="kicker">a little birthday surprise</div>
+  <h1>Happy Birthday,<br><em>El!</em></h1>
+  <p class="lead">Hari ini tentang kamu. Semoga halaman kecil ini bisa jadi salah satu hal manis yang menemani hari spesialmu. ♡</p>
+  <button onclick="document.querySelector('#wish').scrollIntoView({behavior:'smooth'})">Open your surprise ↓</button>
+  <p class="small">made with care, just for you</p>
+ </div>
+</header>
+<section id="wish" class="center">
+ <div class="kicker">01 / make a wish</div>
+ <h2>It's your special day ♡</h2>
+ <p>Semoga tahun ini membawa lebih banyak ketenangan, tawa, kesempatan baik, dan hal-hal yang selama ini kamu harapkan.</p>
+ <button onclick="document.getElementById('secret').style.display='block';this.textContent='A wish just for you ♡'">Tap for a little wish</button>
+ <div class="hidden-note" id="secret">I hope life is gentle with you. May you find little reasons to smile, even on ordinary days. You deserve good things, El. ♡</div>
+</section>
+<section>
+ <div class="kicker">02 / a letter for you</div>
+ <h2>Dear El,</h2>
+ <div class="card letter">Happy birthday, El.
+
+Aku harap di usia yang baru ini, kamu diberi banyak hal baik. Semoga hari-harimu terasa lebih ringan, hatimu lebih tenang, dan selalu ada alasan kecil untuk tersenyum.
+
+Terima kasih sudah menjadi bagian dari cerita dan hari-hariku. Aku mungkin nggak selalu pandai merangkai kata, tapi aku sungguh berharap kamu bisa merasakan betapa berharganya dirimu.
+
+Please take your time, enjoy the little things, and don't forget that you deserve kindness too.
+
+Once again, happy birthday.
+I'm wishing you the loveliest things.
+
+with care,
+me ♡</div>
+</section>
+<section class="center">
+ <div class="kicker">03 / one last thing</div>
+ <h2>Today is yours.</h2>
+ <p>Make a wish, enjoy your day, and let yourself receive all the good things coming your way.</p>
+ <div style="font-size:2rem;color:#c98783">♡ ✦ ♡</div>
+</section>
+<footer>made with love & a little birthday magic ♡<br><span class="small">a tiny birthday page for El</span></footer>
+</main>
+</body>
+</html>
